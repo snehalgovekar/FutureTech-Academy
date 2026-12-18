@@ -1,0 +1,1218 @@
+/* ==========================================================================
+   FutureTech Academy - Complete Stylesheet (HTML5 & CSS3 Only)
+   ========================================================================== */
+
+/* 1. CSS Custom Properties (Consistent Color Palette, Typography & Spacing) */
+:root {
+    --color-primary: #142d4e;
+    --color-primary-dark: #0d1f36;
+    --color-primary-light: #204574;
+    --color-secondary: #0656ab;
+    --color-accent: #f97316;
+    --color-accent-hover: #ea580c;
+
+    --color-bg: #f4f7fb;
+    --color-surface: #ffffff;
+    --color-surface-alt: #eaf2fb;
+    --color-text: #1e293b;
+    --color-text-muted: #475569;
+    --color-border: #dce5f0;
+
+    --font-heading: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --font-body: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+
+    --shadow-sm: 0 2px 8px rgba(20, 45, 78, 0.06);
+    --shadow-md: 0 10px 28px rgba(20, 45, 78, 0.09);
+    --shadow-lg: 0 18px 42px rgba(20, 45, 78, 0.14);
+
+    --transition: 0.25s ease;
+    --container-max: 1180px;
+}
+
+/* 2. Reset & Base Typography */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    line-height: 1.25;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* 3. Reusable Buttons & Section Headers */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.2;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: background-color var(--transition),
+                color var(--transition),
+                border-color var(--transition),
+                transform var(--transition),
+                box-shadow var(--transition);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn:focus-visible {
+    outline: 3px solid rgba(6, 86, 171, 0.4);
+    outline-offset: 2px;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-secondary);
+    box-shadow: 0 8px 20px rgba(6, 86, 171, 0.25);
+}
+
+.btn-accent {
+    background-color: var(--color-accent);
+    color: #ffffff;
+}
+
+.btn-accent:hover {
+    background-color: var(--color-accent-hover);
+    box-shadow: 0 8px 20px rgba(234, 88, 12, 0.28);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-outline:hover {
+    background-color: var(--color-primary);
+    color: #ffffff;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 48px;
+}
+
+.section-eyebrow {
+    font-family: var(--font-heading);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--color-secondary);
+    margin-bottom: 10px;
+}
+
+.section-title {
+    font-size: 2.1rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 14px;
+}
+
+.section-subtitle {
+    color: var(--color-text-muted);
+    font-size: 1.02rem;
+}
+
+/* ==========================================================================
+   4. Header & Navigation Bar (Flexbox + CSS-Only Mobile Menu)
+   ========================================================================== */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--color-primary);
+    box-shadow: 0 4px 18px rgba(13, 31, 54, 0.18);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 76px;
+    position: relative;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.nav-logo {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 4px;
+}
+
+.brand-name {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: -0.01em;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+.nav-toggle-label {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: background-color var(--transition);
+}
+
+.nav-toggle-label:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.nav-toggle-label span {
+    display: block;
+    height: 2.5px;
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 2px;
+    transition: transform var(--transition), opacity var(--transition);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.nav-link {
+    display: inline-block;
+    color: #e2e8f0;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 8px 14px;
+    border-radius: var(--radius-sm);
+    transition: color var(--transition), background-color var(--transition);
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+    color: #ffffff;
+    background-color: var(--color-primary-light);
+}
+
+.nav-login-btn {
+    padding: 9px 20px;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   5. Hero Section
+   ========================================================================== */
+.hero-section {
+    background: linear-gradient(160deg, #e5f0fc 0%, #f4f7fb 58%, #ffffff 100%);
+    padding: 72px 0 80px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.hero-content {
+    flex: 1 1 50%;
+    min-width: 0;
+}
+
+.hero-title {
+    font-size: 2.9rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    letter-spacing: -0.025em;
+    line-height: 1.14;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 1.08rem;
+    color: var(--color-text-muted);
+    margin-bottom: 30px;
+    max-width: 560px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 36px;
+}
+
+.hero-metrics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--color-border);
+}
+
+.metric-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.metric-value {
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--color-secondary);
+}
+
+.metric-label {
+    font-size: 0.86rem;
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+
+.hero-media {
+    flex: 1 1 50%;
+    min-width: 0;
+}
+
+.hero-banner {
+    width: 100%;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(20, 45, 78, 0.08);
+}
+
+/* ==========================================================================
+   6. About Us Section (Flexbox + Mission & Vision)
+   ========================================================================== */
+.about-section {
+    background-color: var(--color-surface);
+}
+
+.about-layout {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    margin-bottom: 48px;
+}
+
+.about-media {
+    flex: 1 1 46%;
+    min-width: 0;
+}
+
+.about-image {
+    width: 100%;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    object-fit: cover;
+}
+
+.about-content {
+    flex: 1 1 54%;
+    min-width: 0;
+}
+
+.about-intro {
+    color: var(--color-text-muted);
+    font-size: 1.03rem;
+    margin-bottom: 24px;
+}
+
+.why-choose-heading {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.why-choose-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.why-choose-list li {
+    position: relative;
+    padding-left: 28px;
+    color: var(--color-text);
+    font-size: 0.98rem;
+}
+
+.why-choose-list li::before {
+    content: "\2713";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #dbeafe;
+    color: var(--color-secondary);
+    font-size: 0.75rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Mission & Vision Blocks */
+.mission-vision-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.mv-card {
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 30px;
+    transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.mv-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: #bfd4ee;
+}
+
+.mv-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background-color: #dbeafe;
+    color: var(--color-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.mv-icon-accent {
+    background-color: #ffedd5;
+    color: var(--color-accent-hover);
+}
+
+.mv-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.mv-text {
+    color: var(--color-text-muted);
+    font-size: 0.97rem;
+}
+
+/* ==========================================================================
+   7. Features Section
+   ========================================================================== */
+.features-section {
+    background-color: var(--color-bg);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.feature-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 30px 24px;
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-secondary);
+}
+
+.feature-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background-color: var(--color-surface-alt);
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    transition: background-color var(--transition), color var(--transition);
+}
+
+.feature-card:hover .feature-icon {
+    background-color: var(--color-primary);
+    color: #ffffff;
+}
+
+.feature-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.feature-text {
+    color: var(--color-text-muted);
+    font-size: 0.94rem;
+}
+
+/* ==========================================================================
+   8. Courses Section (CSS Grid: 3 cols -> 2 cols -> 1 col)
+   ========================================================================== */
+.courses-section {
+    background-color: var(--color-surface);
+}
+
+.course-overview-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 18px;
+    list-style-position: inside;
+    margin: -18px auto 40px;
+    padding: 14px 22px;
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    max-width: 960px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.course-overview-list li::marker {
+    color: var(--color-accent-hover);
+    font-weight: 700;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.course-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-color: #b9d0ec;
+}
+
+.course-image-wrap {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background-color: var(--color-primary);
+}
+
+.course-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.course-card:hover .course-image {
+    transform: scale(1.04);
+}
+
+.course-body {
+    padding: 22px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.course-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.course-level {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--color-secondary);
+    background-color: #e6f0fc;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.course-duration {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--color-text-muted);
+}
+
+.course-title {
+    font-size: 1.22rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.course-description {
+    color: var(--color-text-muted);
+    font-size: 0.94rem;
+    margin-bottom: 22px;
+    flex: 1;
+}
+
+.course-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid var(--color-border);
+}
+
+.course-fee {
+    display: flex;
+    flex-direction: column;
+}
+
+.fee-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-text-muted);
+    font-weight: 600;
+}
+
+.fee-amount {
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--color-primary);
+}
+
+.course-btn {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   9. Student Registration Form Section
+   ========================================================================== */
+.registration-section {
+    background-color: var(--color-bg);
+}
+
+.registration-card {
+    max-width: 820px;
+    margin: 0 auto;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 40px;
+    box-shadow: var(--shadow-md);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.form-group-full {
+    grid-column: 1 / -1;
+}
+
+.form-label {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.required-mark {
+    color: #dc2626;
+}
+
+.form-input {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px 14px;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--color-text);
+    background-color: #f8fafc;
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    transition: border-color var(--transition), box-shadow var(--transition), background-color var(--transition);
+}
+
+.form-input:hover {
+    border-color: #b4c7de;
+}
+
+.form-input:focus {
+    outline: none;
+    background-color: #ffffff;
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 4px rgba(6, 86, 171, 0.14);
+}
+
+.form-textarea {
+    resize: vertical;
+    min-height: 92px;
+}
+
+.form-file {
+    padding: 10px 12px;
+    cursor: pointer;
+}
+
+.form-fieldset {
+    border: none;
+    padding: 0;
+}
+
+.form-fieldset legend {
+    margin-bottom: 10px;
+}
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 24px;
+    padding: 12px 16px;
+    background-color: #f8fafc;
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius-sm);
+}
+
+.radio-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.radio-option input[type="radio"],
+.checkbox-group input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: var(--color-secondary);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.checkbox-group {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 12px;
+    padding-top: 4px;
+}
+
+.checkbox-label {
+    font-size: 0.92rem;
+    color: var(--color-text-muted);
+    cursor: pointer;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+    padding-top: 22px;
+    border-top: 1px solid var(--color-border);
+}
+
+/* ==========================================================================
+   10. Testimonials Section
+   ========================================================================== */
+.testimonials-section {
+    background-color: var(--color-surface);
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+}
+
+.testimonial-card {
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.testimonial-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.testimonial-quote {
+    color: var(--color-text);
+    font-size: 0.97rem;
+    line-height: 1.7;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.author-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--color-primary);
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.92rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.avatar-teal {
+    background-color: #0d9488;
+}
+
+.avatar-orange {
+    background-color: var(--color-accent-hover);
+}
+
+.author-name {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.author-meta {
+    font-size: 0.84rem;
+    color: var(--color-text-muted);
+}
+
+/* ==========================================================================
+   11. Contact Section
+   ========================================================================== */
+.contact-section {
+    background-color: var(--color-bg);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.contact-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 30px 26px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 16px;
+    border-radius: 12px;
+    background-color: var(--color-surface-alt);
+    color: var(--color-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-label {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.contact-value {
+    font-weight: 600;
+    color: var(--color-primary);
+    font-size: 0.98rem;
+    margin-bottom: 6px;
+    word-break: break-word;
+}
+
+.contact-value a:hover {
+    color: var(--color-secondary);
+    text-decoration: underline;
+}
+
+.contact-note {
+    font-size: 0.88rem;
+    color: var(--color-text-muted);
+}
+
+/* ==========================================================================
+   12. Footer
+   ========================================================================== */
+.site-footer {
+    background-color: var(--color-primary-dark);
+    color: #cbd5e1;
+    padding-top: 64px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-logo-link {
+    margin-bottom: 16px;
+}
+
+.footer-tagline {
+    font-size: 0.94rem;
+    color: #94a3b8;
+    max-width: 340px;
+}
+
+.footer-heading {
+    color: #ffffff;
+    font-size: 1.02rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a {
+    font-size: 0.93rem;
+    color: #cbd5e1;
+    transition: color var(--transition);
+}
+
+.footer-links a:hover {
+    color: var(--color-accent);
+}
+
+.footer-bottom {
+    padding: 20px 0;
+}
+
+.footer-bottom-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-size: 0.88rem;
+    color: #94a3b8;
+}
+
+/* ==========================================================================
+   13. Responsive Media Queries (1024px, 768px, 425px, 375px)
+   ========================================================================== */
+
+/* Tablet & Small Desktop (<= 1023px): 2-column course grid */
+@media (max-width: 1023px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 36px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions,
+    .hero-metrics {
+        justify-content: center;
+    }
+
+    .hero-title {
+        font-size: 2.45rem;
+    }
+
+    .about-layout {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimonials-grid,
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Collapsible CSS-only Navigation Drawer (<= 900px) */
+@media (max-width: 900px) {
+    .nav-toggle-label {
+        display: flex;
+    }
+
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--color-primary-dark);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 18px 24px 24px;
+        gap: 14px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    .nav-toggle:checked ~ .nav-menu {
+        display: flex;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+    }
+
+    .nav-link {
+        padding: 11px 14px;
+    }
+
+    .nav-login-btn {
+        width: 100%;
+    }
+}
+
+/* Mobile Screens (<= 767px): 1-column course grid & stacked layouts */
+@media (max-width: 767px) {
+    .container {
+        padding: 0 18px;
+    }
+
+    .section {
+        padding: 58px 0;
+    }
+
+    .section-header {
+        margin-bottom: 34px;
+    }
+
+    .section-title {
+        font-size: 1.75rem;
+    }
+
+    .hero-section {
+        padding: 48px 0 56px;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-description {
+        font-size: 0.98rem;
+    }
+
+    .mission-vision-grid,
+    .features-grid,
+    .courses-grid,
+    .form-grid,
+    .testimonials-grid,
+    .contact-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .registration-card {
+        padding: 24px 18px;
+    }
+
+    .course-overview-list {
+        justify-content: flex-start;
+        padding: 14px 16px;
+        font-size: 0.86rem;
+    }
+
+    .footer-bottom-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Small Mobile Screens (<= 425px & 375px) */
+@media (max-width: 425px) {
+    .brand-name {
+        font-size: 1.05rem;
+    }
+
+    .nav-logo {
+        width: 38px;
+        height: 38px;
+    }
+
+    .hero-title {
+        font-size: 1.72rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-actions .btn,
+    .form-actions .btn {
+        width: 100%;
+    }
+
+    .hero-metrics {
+        gap: 18px;
+    }
+
+    .course-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .course-btn {
+        width: 100%;
+    }
+}

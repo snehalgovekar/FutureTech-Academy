@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FutureTech Academy is an educational technology institute offering practical courses in Full Stack Development, Data Science, Python, Java, UI/UX Design, and Artificial Intelligence.">
+    <title>FutureTech Academy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER & NAVIGATION BAR -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Primary Navigation">
+            <a href="#home" class="nav-brand">
+                <img src="images/logo.png" alt="FutureTech Academy Logo" class="nav-logo" width="48" height="48">
+                <span class="brand-name">FutureTech Academy</span>
+            </a>
+
+            <!-- CSS-only mobile menu toggle -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+            <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#courses" class="nav-link">Courses</a></li>
+                    <li><a href="#registration" class="nav-link">Register</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button type="button" class="btn btn-accent nav-login-btn">Login</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Build Your Future With Technology</h1>
+                    <p class="hero-description">
+                        FutureTech Academy helps learners develop job-ready technology skills through expert guidance,
+                        hands-on training, and real-world projects. Master web development, programming, data science,
+                        design, and artificial intelligence to launch a rewarding IT career.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#courses" class="btn btn-primary">Explore Courses</a>
+                        <a href="#registration" class="btn btn-accent">Join Now</a>
+                    </div>
+                    <div class="hero-metrics" aria-label="Academy Highlights">
+                        <div class="metric-item">
+                            <strong class="metric-value">5,000+</strong>
+                            <span class="metric-label">Students Trained</span>
+                        </div>
+                        <div class="metric-item">
+                            <strong class="metric-value">6 Tracks</strong>
+                            <span class="metric-label">Career Programs</span>
+                        </div>
+                        <div class="metric-item">
+                            <strong class="metric-value">95%</strong>
+                            <span class="metric-label">Placement Assistance</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-media">
+                    <img src="images/banner.jpg"
+                         alt="FutureTech Academy coding studio and industry-ready learning tracks"
+                         class="hero-banner"
+                         width="1200"
+                         height="675">
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT US SECTION (Flexbox Layout + Mission & Vision) -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">About Us</p>
+                    <h2 class="section-title">Welcome to FutureTech Academy</h2>
+                    <p class="section-subtitle">
+                        Practical, mentor-led education designed to bridge the gap between classroom concepts and real software careers.
+                    </p>
+                </div>
+
+                <div class="about-layout">
+                    <div class="about-media">
+                        <img src="images/about.jpg"
+                             alt="FutureTech Academy instructor mentoring students in a modern computer lab"
+                             class="about-image"
+                             width="1024"
+                             height="768">
+                    </div>
+
+                    <div class="about-content">
+                        <p class="about-intro">
+                            FutureTech Academy is a dedicated technology institute committed to delivering quality education
+                            and practical engineering skills. From foundational HTML, CSS, and programming logic to full stack
+                            applications, data analytics, and AI systems, students build real portfolio projects every step of the way.
+                        </p>
+
+                        <h3 class="why-choose-heading">Why Choose Us?</h3>
+                        <ul class="why-choose-list">
+                            <li>Experienced trainers from leading software and product companies</li>
+                            <li>Hands-on lab sessions with real-world capstone projects</li>
+                            <li>Small batch sizes for individual mentorship and regular code reviews</li>
+                            <li>Structured resume workshops, mock interviews, and placement guidance</li>
+                            <li>Industry-recognized course completion certificates</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- MISSION & VISION BLOCKS -->
+                <div class="mission-vision-grid">
+                    <article class="mv-card">
+                        <div class="mv-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <circle cx="12" cy="12" r="6"></circle>
+                                <circle cx="12" cy="12" r="2"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="mv-title">Our Mission</h3>
+                        <p class="mv-text">
+                            To empower learners from every background with practical technical mastery, disciplined problem-solving
+                            habits, and career confidence through accessible, project-based technology education.
+                        </p>
+                    </article>
+
+                    <article class="mv-card">
+                        <div class="mv-icon mv-icon-accent" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="mv-title">Our Vision</h3>
+                        <p class="mv-text">
+                            To be a trusted launchpad for the next generation of software developers, designers, and data
+                            innovators who build reliable, human-centered digital products across the globe.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURES SECTION -->
+        <section id="features" class="section features-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">Academy Strengths</p>
+                    <h2 class="section-title">Built for Practical Career Growth</h2>
+                    <p class="section-subtitle">
+                        Every program combines structured instruction, applied coding labs, and dedicated career support.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Expert Trainers</h3>
+                        <p class="feature-text">
+                            Learn directly from practicing engineers and designers who bring up-to-date industry workflows into every session.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Practical Learning</h3>
+                        <p class="feature-text">
+                            Spend over 70% of your training writing real code, debugging live projects, and building a GitHub portfolio.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Placement Support</h3>
+                        <p class="feature-text">
+                            Receive one-on-one resume polishing, technical interview prep, and hiring partner referrals upon completion.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="8" r="6"></circle>
+                                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">Certification</h3>
+                        <p class="feature-text">
+                            Earn a verified FutureTech Academy certificate validating your capstone projects and technical readiness.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSES SECTION (CSS Grid) -->
+        <section id="courses" class="section courses-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">Curriculum</p>
+                    <h2 class="section-title">Our Popular Courses</h2>
+                    <p class="section-subtitle">
+                        Explore six structured programs designed to take you from core fundamentals to production-ready skills.
+                    </p>
+                </div>
+
+                <!-- Ordered overview of offered tracks -->
+                <ol class="course-overview-list" aria-label="Courses Offered">
+                    <li>Full Stack Development</li>
+                    <li>Data Science</li>
+                    <li>Python Programming</li>
+                    <li>Java Development</li>
+                    <li>UI/UX Design</li>
+                    <li>Artificial Intelligence</li>
+                </ol>
+
+                <div class="courses-grid">
+                    <!-- Course 1 -->
+                    <article class="course-card">
+                        <div class="course-image-wrap">
+                            <img src="images/courses/fullstack.jpg"
+                                 alt="Full Stack Development web architecture and code workspace"
+                                 class="course-image"
+                                 width="1200"
+                                 height="675">
+                        </div>
+                        <div class="course-body">
+                            <div class="course-meta">
+                                <span class="course-level">Beginner to Advanced</span>
+                                <span class="course-duration">6 Months</span>
+                            </div>
+                            <h3 class="course-title">Full Stack Development</h3>
+                            <p class="course-description">
+                                Build responsive websites and scalable web applications using HTML5, CSS3, modern JavaScript, backend APIs, and SQL databases.
+                            </p>
+                            <div class="course-footer">
+                                <div class="course-fee">
+                                    <span class="fee-label">Course Fee</span>
+                                    <strong class="fee-amount">&#8377;24,999</strong>
+                                </div>
+                                <a href="#registration" class="btn btn-primary course-btn">Enroll Now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Course 2 -->
+                    <article class="course-card">
+                        <div class="course-image-wrap">
+                            <img src="images/courses/datascience.jpg"
+                                 alt="Data Science analytics plots and statistical charts on a laptop"
+                                 class="course-image"
+                                 width="1200"
+                                 height="675">
+                        </div>
+                        <div class="course-body">
+                            <div class="course-meta">
+                                <span class="course-level">Intermediate</span>
+                                <span class="course-duration">6 Months</span>
+                            </div>
+                            <h3 class="course-title">Data Science</h3>
+                            <p class="course-description">
+                                Turn raw datasets into actionable insights with Python, statistics, data visualization, SQL analytics, and predictive modeling.
+                            </p>
+                            <div class="course-footer">
+                                <div class="course-fee">
+                                    <span class="fee-label">Course Fee</span>
+                                    <strong class="fee-amount">&#8377;29,999</strong>
+                                </div>
+                                <a href="#registration" class="btn btn-primary course-btn">Enroll Now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Course 3 -->
+                    <article class="course-card">
+                        <div class="course-image-wrap">
+                            <img src="images/courses/python.jpg"
+                                 alt="Python Programming editor and console output"
+                                 class="course-image"
+                                 width="1200"
+                                 height="675">
+                        </div>
+                        <div class="course-body">
+                            <div class="course-meta">
+                                <span class="course-level">Beginner</span>
+                                <span class="course-duration">3 Months</span>
+                            </div>
+                            <h3 class="course-title">Python Programming</h3>
+                            <p class="course-description">
+                                Master Python fundamentals, data structures, object-oriented programming, scripting automation, and practical mini-projects.
+                            </p>
+                            <div class="course-footer">
+                                <div class="course-fee">
+                                    <span class="fee-label">Course Fee</span>
+                                    <strong class="fee-amount">&#8377;12,999</strong>
+                                </div>
+                                <a href="#registration" class="btn btn-primary course-btn">Enroll Now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Course 4 -->
+                    <article class="course-card">
+                        <div class="course-image-wrap">
+                            <img src="images/courses/java.jpg"
+                                 alt="Java Development code and Spring Boot backend architecture"
+                                 class="course-image"
+                                 width="1200"
+                                 height="675">
+                        </div>
+                        <div class="course-body">
+                            <div class="course-meta">
+                                <span class="course-level">Intermediate</span>
+                                <span class="course-duration">5 Months</span>
+                            </div>
+                            <h3 class="course-title">Java Development</h3>
+                            <p class="course-description">
+                                Learn Core Java, OOP principles, Collections, JDBC, and Spring Boot to architect dependable enterprise backend services.
+                            </p>
+                            <div class="course-footer">
+                                <div class="course-fee">
+                                    <span class="fee-label">Course Fee</span>
+                                    <strong class="fee-amount">&#8377;19,999</strong>
+                                </div>
+                                <a href="#registration" class="btn btn-primary course-btn">Enroll Now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Course 5 -->
+                    <article class="course-card">
+                        <div class="course-image-wrap">
+                            <img src="images/courses/uiux.jpg"
+                                 alt="UI/UX Design tokens, mobile wireframe prototype, and UX workflow"
+                                 class="course-image"
+                                 width="1200"
+                                 height="675">
+                        </div>
+                        <div class="course-body">
+                            <div class="course-meta">
+                                <span class="course-level">Beginner</span>
+                                <span class="course-duration">4 Months</span>
+                            </div>
+                            <h3 class="course-title">UI/UX Design</h3>
+                            <p class="course-description">
+                                Craft intuitive digital products through user research, wireframing, interactive prototyping, design systems, and usability testing.
+                            </p>
+                            <div class="course-footer">
+                                <div class="course-fee">
+                                    <span class="fee-label">Course Fee</span>
+                                    <strong class="fee-amount">&#8377;16,999</strong>
+                                </div>
+                                <a href="#registration" class="btn btn-primary course-btn">Enroll Now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Course 6 -->
+                    <article class="course-card">
+                        <div class="course-image-wrap">
+                            <img src="images/courses/ai.jpg"
+                                 alt="Artificial Intelligence neural network diagram and accuracy metrics"
+                                 class="course-image"
+                                 width="1200"
+                                 height="675">
+                        </div>
+                        <div class="course-body">
+                            <div class="course-meta">
+                                <span class="course-level">Advanced</span>
+                                <span class="course-duration">6 Months</span>
+                            </div>
+                            <h3 class="course-title">Artificial Intelligence</h3>
+                            <p class="course-description">
+                                Explore machine learning algorithms, deep neural networks, natural language processing, and computer vision through applied labs.
+                            </p>
+                            <div class="course-footer">
+                                <div class="course-fee">
+                                    <span class="fee-label">Course Fee</span>
+                                    <strong class="fee-amount">&#8377;34,999</strong>
+                                </div>
+                                <a href="#registration" class="btn btn-primary course-btn">Enroll Now</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- STUDENT REGISTRATION FORM SECTION (Frontend HTML5 Validation Only) -->
+        <section id="registration" class="section registration-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">Admissions Open</p>
+                    <h2 class="section-title">Student Registration</h2>
+                    <p class="section-subtitle">
+                        Complete the registration form below to reserve your seat in the upcoming batch.
+                    </p>
+                </div>
+
+                <div class="registration-card">
+                    <form class="registration-form" action="#" method="post">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="full-name" class="form-label">Full Name <span class="required-mark">*</span></label>
+                                <input type="text"
+                                       id="full-name"
+                                       name="full_name"
+                                       class="form-input"
+                                       placeholder="Enter your full name"
+                                       required
+                                       minlength="3"
+                                       maxlength="60">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address <span class="required-mark">*</span></label>
+                                <input type="email"
+                                       id="email"
+                                       name="email"
+                                       class="form-input"
+                                       placeholder="student@example.com"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="mobile" class="form-label">Mobile Number <span class="required-mark">*</span></label>
+                                <input type="tel"
+                                       id="mobile"
+                                       name="mobile"
+                                       class="form-input"
+                                       placeholder="10-digit mobile number"
+                                       pattern="[0-9]{10}"
+                                       minlength="10"
+                                       maxlength="10"
+                                       title="Please enter a 10-digit mobile number"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="password" class="form-label">Password <span class="required-mark">*</span></label>
+                                <input type="password"
+                                       id="password"
+                                       name="password"
+                                       class="form-input"
+                                       placeholder="Minimum 8 characters"
+                                       required
+                                       minlength="8"
+                                       maxlength="32">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="dob" class="form-label">Date of Birth <span class="required-mark">*</span></label>
+                                <input type="date"
+                                       id="dob"
+                                       name="dob"
+                                       class="form-input"
+                                       required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="course-select" class="form-label">Select Course <span class="required-mark">*</span></label>
+                                <select id="course-select" name="course" class="form-input" required>
+                                    <option value="" disabled selected>-- Choose a course --</option>
+                                    <option value="full-stack">Full Stack Development</option>
+                                    <option value="data-science">Data Science</option>
+                                    <option value="python">Python Programming</option>
+                                    <option value="java">Java Development</option>
+                                    <option value="ui-ux">UI/UX Design</option>
+                                    <option value="ai">Artificial Intelligence</option>
+                                </select>
+                            </div>
+
+                            <fieldset class="form-group form-fieldset form-group-full">
+                                <legend class="form-label">Gender <span class="required-mark">*</span></legend>
+                                <div class="radio-group">
+                                    <div class="radio-option">
+                                        <input type="radio" id="gender-male" name="gender" value="male" required>
+                                        <label for="gender-male">Male</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" id="gender-female" name="gender" value="female">
+                                        <label for="gender-female">Female</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" id="gender-other" name="gender" value="other">
+                                        <label for="gender-other">Other</label>
+                                    </div>
+                                </div>
+                            </fieldset>
+
+                            <div class="form-group form-group-full">
+                                <label for="address" class="form-label">Address <span class="required-mark">*</span></label>
+                                <textarea id="address"
+                                          name="address"
+                                          class="form-input form-textarea"
+                                          rows="3"
+                                          placeholder="Enter your complete residential address"
+                                          required
+                                          minlength="10"
+                                          maxlength="300"></textarea>
+                            </div>
+
+                            <div class="form-group form-group-full">
+                                <label for="resume" class="form-label">Resume Upload (PDF, DOC, or DOCX)</label>
+                                <input type="file"
+                                       id="resume"
+                                       name="resume"
+                                       class="form-input form-file"
+                                       accept=".pdf,.doc,.docx">
+                            </div>
+
+                            <div class="form-group form-group-full checkbox-group">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <label for="terms" class="checkbox-label">
+                                    I agree to the FutureTech Academy terms and conditions and confirm that the information provided is accurate. <span class="required-mark">*</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Submit Registration</button>
+                            <button type="reset" class="btn btn-outline">Reset</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section id="testimonials" class="section testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">Student Stories</p>
+                    <h2 class="section-title">What Our Learners Say</h2>
+                    <p class="section-subtitle">
+                        Hear from graduates who transformed their technical skills and stepped into rewarding tech roles.
+                    </p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <article class="testimonial-card">
+                        <p class="testimonial-quote">
+                            "The Full Stack Development course gave me real confidence in building websites from scratch. Every assignment built into a live portfolio project that helped me land my first developer role."
+                        </p>
+                        <div class="testimonial-author">
+                            <span class="author-avatar" aria-hidden="true">AS</span>
+                            <div>
+                                <h3 class="author-name">Aarav Sharma</h3>
+                                <p class="author-meta">Full Stack Development &bull; Junior Web Developer</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <p class="testimonial-quote">
+                            "Trainers at FutureTech Academy explain complex Data Science and Python concepts with clarity. The weekly lab reviews and mock interviews made a huge difference during campus placements."
+                        </p>
+                        <div class="testimonial-author">
+                            <span class="author-avatar avatar-teal" aria-hidden="true">PN</span>
+                            <div>
+                                <h3 class="author-name">Priya Nair</h3>
+                                <p class="author-meta">Data Science &bull; Data Analyst</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <p class="testimonial-quote">
+                            "Joining the UI/UX Design track taught me how to think from the user's perspective, design clean layouts, and present case studies professionally. I now work on mobile apps every day."
+                        </p>
+                        <div class="testimonial-author">
+                            <span class="author-avatar avatar-orange" aria-hidden="true">RV</span>
+                            <div>
+                                <h3 class="author-name">Rohan Verma</h3>
+                                <p class="author-meta">UI/UX Design &bull; Product Designer</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-eyebrow">Get In Touch</p>
+                    <h2 class="section-title">Contact Us</h2>
+                    <p class="section-subtitle">
+                        Have questions about batch timings, syllabus details, or admissions? Reach out to our team.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <article class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="contact-label">Email</h3>
+                        <p class="contact-value">
+                            <a href="mailto:info@futuretechacademy.com">info@futuretechacademy.com</a>
+                        </p>
+                        <p class="contact-note">We reply within 1 business day.</p>
+                    </article>
+
+                    <article class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="contact-label">Phone</h3>
+                        <p class="contact-value">
+                            <a href="tel:+919876543210">+91 98765 43210</a>
+                        </p>
+                        <p class="contact-note">Mon &ndash; Sat, 9:00 AM &ndash; 6:30 PM IST</p>
+                    </article>
+
+                    <article class="contact-card">
+                        <div class="contact-icon" aria-hidden="true">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="contact-label">Campus Address</h3>
+                        <p class="contact-value">2nd Floor, Tech Park Plaza</p>
+                        <p class="contact-note">MG Road, Bengaluru, Karnataka 560001</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="nav-brand footer-logo-link">
+                    <img src="images/logo.png" alt="FutureTech Academy Logo" class="nav-logo" width="42" height="42">
+                    <span class="brand-name">FutureTech Academy</span>
+                </a>
+                <p class="footer-tagline">
+                    Empowering aspiring developers, designers, and data specialists with practical technology training since 2020.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Useful Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#registration">Student Registration</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-heading">Popular Programs</h3>
+                <ul class="footer-links">
+                    <li><a href="#courses">Full Stack Development</a></li>
+                    <li><a href="#courses">Data Science</a></li>
+                    <li><a href="#courses">Python Programming</a></li>
+                    <li><a href="#courses">Java Development</a></li>
+                    <li><a href="#courses">UI/UX Design</a></li>
+                    <li><a href="#courses">Artificial Intelligence</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 FutureTech Academy. All rights reserved.</p>
+                <p>Built with semantic HTML5 &amp; CSS3</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
