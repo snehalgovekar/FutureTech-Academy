@@ -41,7 +41,7 @@ FutureTech-Academy/
 
 1. Clone or download this repository:
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/snehalgovekar/FutureTech-Academy.git
    cd FutureTech-Academy
    ```
 2. Open `index.html` directly in any modern web browser (Chrome, Edge, Firefox, or Safari) by double-clicking it, **or** serve it locally with a simple HTTP server:
